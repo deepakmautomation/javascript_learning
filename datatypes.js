@@ -26,3 +26,7 @@ console.log(undef);
 console.log(obj);
 console.log(address);
 console.log(address.city);
+console.log(address['State']); // Dot notation and Bracket notation
+console.log(address.State); 
+console.log(address['doornum']);
+console.log(address.doornum);
