@@ -4,8 +4,12 @@ let text = 'This is String datatype' //String
 let status =  true; //Boolean
 let nul = null; //Null
 let undef =undefined;
-let obj = new Object(); //Object
-let address = {
+
+let obj = new Object(); //Object in java Style
+obj.name = 'John';
+obj.city = 'Horsham';
+
+let address = { // Object
     doornum:4,
     street:'2nd',
     city:'Horsham',
