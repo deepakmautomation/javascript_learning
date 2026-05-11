@@ -9,7 +9,7 @@ let obj = new Object(); //Object in java Style
 obj.name = 'John';
 obj.city = 'Horsham';
 
-let address = { // Object
+let address = { // Object Literal
     doornum:4,
     street:'2nd',
     city:'Horsham',
